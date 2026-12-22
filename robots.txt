@@ -1,0 +1,6 @@
+# TEST verzija: sajt je sakriven preko oznake noindex u index.html.
+# Kad sajt postane pravi, u index.html promeni "noindex, nofollow" u "index, follow".
+User-agent: *
+Allow: /
+
+Sitemap: https://luka2454.github.io/Owell-Beauty-Studio/sitemap.xml
